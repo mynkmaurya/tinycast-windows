@@ -1,0 +1,18 @@
+[package]
+name = "tinycast-app"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "tinycast"
+path = "src/main.rs"
+
+[dependencies]
+chrono.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+tinycast-core = { path = "../tinycast-core" }
+tinycast-win32 = { path = "../tinycast-win32" }
+uuid.workspace = true
+windows.workspace = true
